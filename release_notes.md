@@ -1,4 +1,4 @@
-# Azure Functions CLI 4.10.0
+# Azure Functions CLI 4.11.0
 
 #### Host Version
 
@@ -12,3 +12,4 @@
 - Fix `func pack` throwing cryptic `Unsupported runtime: None` when `local.settings.json` is absent and `FUNCTIONS_WORKER_RUNTIME` is not set (#4829)
 - Mark Node.js 24 as GA in stacks.json (add Flex Consumption SKU) (#4867)
 - Surface SSL/TLS certificate errors clearly when SSL inspection proxies intercept connections (#4857)
+- Add `McpPromptTrigger` template for dotnet-isolated `func new`
